@@ -135,4 +135,7 @@ const menuItems = [
 
 export const categories = ["All", "Coffee", "Beverages", "Snacks"];
 
-export default menuItems;
+export default menuItems.map(item => ({
+  ...item,
+  image: import.meta.env.BASE_URL + (item.image.startsWith('/') ? item.image.slice(1) : item.image)
+}));

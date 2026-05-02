@@ -52,7 +52,7 @@ export default function CafeIntro() {
             More Than Just Coffee
           </h2>
           <p className="text-text-light text-lg max-w-2xl mx-auto leading-relaxed">
-            At Cup & Cozy, we believe that great coffee is an experience — a moment
+            At Cartel-Cafe&Bistro, we believe that great coffee is an experience — a moment
             of calm in a busy world. Every detail is crafted to make your visit
             unforgettable.
           </p>

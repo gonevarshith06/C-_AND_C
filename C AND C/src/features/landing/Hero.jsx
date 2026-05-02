@@ -77,8 +77,8 @@ export default function Hero({ onExplore }) {
         style={{ willChange: "transform, opacity" }}
       >
         <img
-          src="/images/hero.png"
-          alt="Cup & Cozy Café"
+          src={`${import.meta.env.BASE_URL}images/hero.png`}
+          alt="Cartel-Cafe&Bistro Café"
           className="w-full h-full object-cover"
         />
         {/* Gradient overlays */}
@@ -100,7 +100,7 @@ export default function Hero({ onExplore }) {
           className="font-display text-5xl sm:text-6xl md:text-8xl font-bold text-white mb-6 leading-tight"
           style={{ willChange: "contents" }}
         >
-          Cup & Cozy
+          Cartel-Cafe&Bistro
         </h1>
 
         <p

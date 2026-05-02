@@ -81,7 +81,7 @@ export default function DrinkCustomizer({ onBack }) {
       name: drinkName,
       description: `Your custom creation: ${size} ${base} with ${milk} milk, ${sweetness}% sweetness${selectedAddons.length > 0 ? `, + ${selectedAddons.map(a => addons.find(ad => ad.value === a)?.label).join(", ")}` : ""}`,
       price: totalPrice,
-      image: base === "matcha" ? "/images/matcha_latte.png" : base === "coldbrew" ? "/images/iced_latte.png" : "/images/cappuccino.png",
+      image: import.meta.env.BASE_URL + (base === "matcha" ? "images/matcha_latte.png" : base === "coldbrew" ? "images/iced_latte.png" : "images/cappuccino.png"),
       category: "Custom",
       tags: ["custom"],
       calories: 150,

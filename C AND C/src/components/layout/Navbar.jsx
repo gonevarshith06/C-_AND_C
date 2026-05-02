@@ -38,7 +38,7 @@ const Navbar = memo(function Navbar({ currentPage, onNavigate, onOpenLoyalty }) 
             <span className="text-white text-lg">☕</span>
           </div>
           <span className="font-display text-2xl font-bold text-coffee tracking-tight">
-            Cup & Cozy
+            Cartel-Cafe&Bistro
           </span>
         </button>
 
